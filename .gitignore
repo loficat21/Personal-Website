@@ -4,3 +4,10 @@ __pycache__/
 *.tmp
 .env*
 node_modules/
+
+# Full-resolution downloads stay local; keep previews and web display assets.
+/assets/originals/
+
+# Local project documentation (retain vendored upstream documentation).
+/README.md
+/curator/README.md
