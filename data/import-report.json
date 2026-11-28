@@ -1,0 +1,23 @@
+{
+  "round": "round-3",
+  "target": 200,
+  "saved": 200,
+  "keptFromEarlierRounds": 380,
+  "shortfall": 0,
+  "unresolvedSources": 2,
+  "preferredTopicMatches": 191,
+  "articleMetadataRetrieved": 198,
+  "focus": "art-landscape",
+  "randomImages": 20,
+  "focusedImages": 180,
+  "topicCounts": {
+    "history": 65,
+    "nature": 141,
+    "art": 63,
+    "landscape": 82,
+    "weather": 38
+  },
+  "failures": [],
+  "metadataErrors": [],
+  "completedAt": "2026-11-28T16:05:09.346583+00:00"
+}

@@ -1,0 +1,19 @@
+georgescu-roegen-sun.png
+
+The Sun, photograph by Arun Kulshreshtha.
+Source: https://commons.wikimedia.org/wiki/File:The_Sun.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/e/eb/The_Sun.jpg
+License: Creative Commons Attribution-ShareAlike 2.5 Generic
+https://creativecommons.org/licenses/by-sa/2.5/
+
+Figure caption and article:
+https://en.wikipedia.org/wiki/Nicholas_Georgescu-Roegen
+“The sun will continue to shine on earth for billions of years to come.”
+Wikipedia text is available under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The screenshot supplied in the conversation was not available as a local file.
+This figure was rendered from the matching, uncropped Wikimedia photograph and
+the original article caption, with the supplied screenshot's frame and layout.
+The resulting figure is shared under CC BY-SA 4.0.
+This asset is independent of the curated Are.na manifest.

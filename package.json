@@ -1,0 +1,24 @@
+{
+  "name": "gian-paredes-personal-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:bonsai": "python3 scripts/build_bonsai.py",
+    "prestart": "npm run build:bonsai",
+    "start": "node server.mjs",
+    "prepare:images": "python3 scripts/prepare_images.py",
+    "pretest": "npm run build:bonsai",
+    "test": "node --test test/*.test.mjs && npm --prefix curator test",
+    "pretest:browser": "npm run build:bonsai",
+    "test:browser": "node test/browser.mjs && npm --prefix curator run test:browser",
+    "import": "npm --prefix curator run import",
+    "next-round": "npm --prefix curator run next-round --"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@xterm/headless": "6.0.0"
+  }
+}

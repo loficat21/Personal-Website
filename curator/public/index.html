@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A personal collection of images, captions, and unexpected connections from Wikipedia.">
+    <title>Wiki poetics — a collection in progress</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/curator/style.css">
+    <script type="module" src="/curator/app.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="identity">
+        <h1>Wiki poetics</h1>
+        <p>A collection of things that connect us.</p>
+      </div>
+      <div class="tools">
+        <nav aria-label="Collection views">
+          <button id="new-tab" type="button" aria-pressed="false" hidden>New <span id="new-count">—</span></button>
+          <button id="selected-tab" type="button" aria-pressed="true">Selected <span id="selected-count">—</span></button>
+          <button id="removed-tab" type="button" aria-pressed="false">Removed <span id="removed-count">—</span></button>
+        </nav>
+        <button id="undo" type="button" disabled>Undo</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="collection-info">
+        <p id="view-description">Open an image to look closer. Remove anything that doesn’t belong.</p>
+        <p id="save-state" role="status" aria-live="polite">Loading collection…</p>
+      </div>
+      <div id="error" class="error" role="alert" hidden></div>
+      <section id="gallery" class="gallery" aria-label="Selected images" aria-busy="true"></section>
+      <div id="empty" class="empty" hidden>
+        <p id="empty-title"></p>
+        <p id="empty-description"></p>
+        <button id="retry" type="button" hidden>Try again</button>
+      </div>
+    </main>
+
+    <footer>
+      <a href="https://www.are.na/chaski-_/wiki-poetics" target="_blank" rel="noopener noreferrer">Collected through wiki poetics on Are.na</a>
+      <p>Images, captions, and unexpected connections.</p>
+    </footer>
+
+    <dialog id="detail" aria-labelledby="detail-title">
+      <div class="detail-toolbar">
+        <p id="detail-position"></p>
+        <button id="close-detail" type="button" aria-label="Close image detail">Close</button>
+      </div>
+      <div class="detail-image-wrap"><img id="detail-image" alt=""></div>
+      <div class="detail-bottom">
+        <div class="detail-text">
+          <h2 id="detail-title"></h2>
+          <p id="detail-caption"></p>
+          <p id="detail-topics" class="source-state" hidden></p>
+          <p id="detail-source-state" class="source-state"></p>
+          <div id="detail-links" class="detail-links"></div>
+        </div>
+        <div class="detail-actions">
+          <button id="previous" type="button">Previous</button>
+          <button id="next" type="button">Next</button>
+          <button id="detail-toggle" type="button"></button>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

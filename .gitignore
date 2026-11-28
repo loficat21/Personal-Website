@@ -1,0 +1,6 @@
+.cache/
+__pycache__/
+*.part
+*.tmp
+.env*
+node_modules/

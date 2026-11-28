@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Gian Paredes — computer science student at ETH Zurich, interested in visual computing and machine learning.">
+    <title>Gian Paredes</title>
+    <link rel="icon" href="data:,">
+    <link rel="preload" href="/fonts/libertinus-serif-regular.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="/style.css">
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#about">Skip to about me</a>
+    <nav class="section-nav" aria-label="Sections">
+      <a href="#home" aria-current="location"><span class="nav-line" aria-hidden="true"></span><span>home</span></a>
+      <a href="#about"><span class="nav-line" aria-hidden="true"></span><span>about me</span></a>
+      <a href="#hobbies"><span class="nav-line" aria-hidden="true"></span><span>hobbies</span></a>
+    </nav>
+
+    <main>
+      <section id="home" class="home" aria-labelledby="name">
+        <div class="image-picker">
+        <figure class="opening-image">
+          <a id="wikipedia-image-link" href="https://en.wikipedia.org/wiki/Nicholas_Georgescu-Roegen" target="_blank" rel="noopener noreferrer" aria-label="Open this image’s Wikipedia page">
+            <img id="wikipedia-image" data-default-id="georgescu-roegen-sun" data-title="The sun will continue to shine on earth for billions of years to come." src="/images/georgescu-roegen-sun.png" alt="The sun will continue to shine on earth for billions of years to come. Original Wikipedia image and caption.">
+          </a>
+        </figure>
+        <button id="reroll-image" class="reroll" type="button" aria-label="Show another Wikipedia image" title="Show another Wikipedia image" hidden disabled>
+          <svg class="die" width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><rect x="3" y="3" width="22" height="22" rx="4" stroke="currentColor" stroke-width="1.2"/><g fill="currentColor"><circle cx="9" cy="9" r="1.4"/><circle cx="19" cy="9" r="1.4"/><circle cx="14" cy="14" r="1.4"/><circle cx="9" cy="19" r="1.4"/><circle cx="19" cy="19" r="1.4"/></g></svg>
+        </button>
+        <p id="image-status" class="visually-hidden" role="status"></p>
+        </div>
+        <h1 id="name">Gian Paredes</h1>
+        <p class="short-bio">A computer science student with interests in visual computing and ma</p>
+        <a class="section-link" href="#about"><span class="down-arrow" aria-hidden="true">↓</span><span>more about me</span></a>
+      </section>
+
+      <section id="about" class="about section" aria-labelledby="about-heading">
+        <div class="about-content">
+        <div class="about-title">
+          <h2 id="about-heading">about me</h2>
+          <a class="social-link" href="https://ch.linkedin.com/in/gian-paredes-08ab32259" target="_blank" rel="noopener noreferrer" aria-label="Gian on LinkedIn"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 2H3.55C2.7 2 2 2.68 2 3.52v16.96c0 .84.7 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.75H4.98V9.2h2.95v9.55ZM6.45 7.9a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.3 10.85H15.8V14.1c0-1.1-.02-2.53-1.55-2.53-1.55 0-1.79 1.21-1.79 2.45v4.73H9.51V9.2h2.83v1.3h.04c.4-.75 1.36-1.55 2.79-1.55 2.99 0 3.58 1.97 3.58 4.53v5.27Z"/></svg></a>
+          <a class="social-link" href="https://github.com/loficat21" target="_blank" rel="noopener noreferrer" aria-label="Gian on GitHub"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.23.71-1.51-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.16a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.55.23 2.69.11 2.98.72.79 1.16 1.8 1.16 3.03 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.04.76 2.1v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg></a>
+        </div>
+        <p><span>Curious about the world and how it works.</span><span>I enjoy building things, exploring new places,</span><span>and learning a little about almost everything.</span></p>
+
+        <h3>University</h3>
+        <p>Last year, I worked at <a href="https://swissloop.ch/" target="_blank" rel="noopener noreferrer">Swissloop</a>, where I developed the control panel for the team’s 2025 and 2026 Hyperloop pods, contributing to our victory at the European Hyperloop Competition. Built with React, Node.js, and TypeScript, it let the team monitor telemetry, send commands, and update configurations, with dedicated logging to trace time-sensitive communication. Working alongside evolving hardware taught me about collaboration and reliable software, and I designed the panel so future teams could maintain and adapt it.</p>
+
+        <h3>Gap Year</h3>
+        <p>In 2023, I volunteered at Fundación ECOS in the Galápagos to practice my Spanish whilst working as a park ranger, helping with campaigns against invasive species and protecting the fragile but incredibly beautiful and unique ecosystem of the Galápagos Islands.</p>
+        <p>I spent the second half of my gap year as an IT intern at Montana Química in São Paulo, Brazil, to better my Portuguese and gain experience in the tech sector.</p>
+        <p>Over the winter, I also briefly worked as a snowboard and ski instructor in Switzerland.</p>
+
+        <h3>High School</h3>
+        <p>I completed high school at the Freies Gymnasium Zurich, where I wrote a thesis paper on the collapse of complex societies titled <a href="/documents/collapse-of-civilizations.pdf" target="_blank" rel="noopener">“Comparing the End of Civilizations”</a>—a work I still hold dear to this day.</p>
+        <a class="section-link" href="#hobbies"><span class="down-arrow" aria-hidden="true">↓</span><span>hobbies</span></a>
+        </div>
+      </section>
+
+      <section id="hobbies" class="hobbies section" aria-labelledby="hobbies-heading">
+        <div class="hobbies-content">
+        <h2 id="hobbies-heading">hobbies</h2>
+        <p>The pursuit of knowledge and the feeling of wanting to know as much as possible about the world around me have been a central part of my life. Maths and physics have been a focus of that: I competed in Physics Olympiads as a young teenager and learned to code when I was 12, but I also equally adore running, cooking, reading, history, geography, and pop culture such as music and anime. These have led me to do many things, such as:</p>
+        <ul class="hobbies-list">
+          <li>Running the Zurich Marathon and several other trail races in the Alps</li>
+          <li>Becoming a global top 3,000 player in GeoGuessr; always looking for someone to share knowledge about the world with :)</li>
+          <li>Reading a lot of books, ofc; favourite authors include Haruki Murakami, Franz Kafka, Charles Dickens, Kazuo Ishiguro, and Friedrich Dürrenmatt</li>
+          <li>Making the best carbonara ever (may sound arrogant, but you haven't tried it yet, have you?)</li>
+        </ul>
+        <figure class="bonsai-display">
+        <pre class="bonsai" role="img" aria-label="A bonsai tree growing live with cbonsai">
+          .-~~~-.
+  .- ~ ~-(       )_ _
+ /                   ~ -.
+|       .-~-.            \
+ \     /     \     .-~-.  |
+  ~-._|       |___ /     \ /
+       \     /   ~\     /~
+    .-~ |   |      |   |
+   /    |   |      |   |
+   \    |   |   _./   /
+    ~-._ \   \_/   _.-
+         |       /~
+         |      |
+          \     \
+           |     |
+         _/       \_
+    ____/___________\____
+    \                   /
+     \_________________/
+         |         |
+</pre>
+        <figcaption class="bonsai-credit">This tree grows with <a href="https://gitlab.com/jallbrit/cbonsai" target="_blank" rel="noopener noreferrer">cbonsai</a>, an open-source bonsai generator.</figcaption>
+        </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Reach out to me: <a href="mailto:gian@paredes.ec">gian@paredes.ec</a></p>
+      <p class="image-credit">the wikipedia images were pulled from <a href="https://www.are.na/chaski-_/wiki-poetics" target="_blank" rel="noopener noreferrer">https://www.are.na/chaski-_/wiki-poetics</a>, a wonderful, curated gallery of wikipedia commons images.</p>
+      <nav class="polyring" aria-label="Polyring webring">
+        <a id="polyring-previous" href="https://dejianzhou.com" aria-label="Previous Polyring site">&lt;- previous</a><span aria-hidden="true">|</span><a href="https://polyring.ch/">polyring member</a><span aria-hidden="true">|</span><a id="polyring-next" href="https://xyquadrat.ch" aria-label="Next Polyring site">next -&gt;</a>
+      </nav>
+    </footer>
+  </body>
+</html>

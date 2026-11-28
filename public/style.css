@@ -1,0 +1,86 @@
+@font-face { font-family: 'Libertinus Serif'; src: url('/fonts/libertinus-serif-regular.ttf') format('truetype'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Libertinus Serif'; src: url('/fonts/libertinus-serif-semibold.ttf') format('truetype'); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Libertinus Serif'; src: url('/fonts/libertinus-serif-italic.ttf') format('truetype'); font-style: italic; font-weight: 400; font-display: swap; }
+:root { color-scheme: light; background: #faf9f6; color: #2c2b28; font-family: 'Libertinus Serif', Georgia, serif; font-size: 18px; font-synthesis: none; --quiet: #77746d; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; overscroll-behavior-y: none; }
+body { margin: 0; }
+main, footer { width: min(100% - 48px, 620px); margin-inline: auto; }
+p { line-height: 1.65; margin: 0 0 1.35em; }
+a { color: inherit; text-decoration-thickness: .04em; text-underline-offset: .18em; }
+a:hover { color: #77715f; }
+a:focus-visible, button:focus-visible { outline: 1px solid currentColor; outline-offset: 6px; }
+h1, h2, h3 { font-weight: 400; }
+h1 { font-size: 1.9rem; letter-spacing: -.025em; line-height: 1.15; margin: 0; }
+h2 { font-size: 1.45rem; line-height: 1.2; margin: 0 0 2.5rem; }
+h3 { font-size: 1rem; font-style: italic; margin: 2.5rem 0 1rem; }
+.skip-link { position: fixed; left: 24px; top: -100px; background: #faf9f6; z-index: 10; padding: 8px; }
+.skip-link:focus { top: 16px; }
+.home { display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 100svh; padding-block: 2.5rem; text-align: center; }
+.image-picker { width: 100%; display: flex; flex-direction: column; align-items: center; margin-bottom: 3.3rem; }
+.opening-image { margin: 0; width: min(100%, 540px); height: clamp(300px, 44svh, 480px); display: flex; justify-content: center; align-items: center; }
+.opening-image a { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+.opening-image img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.js .opening-image img { opacity: 0; }
+.reroll { display: grid; place-items: center; width: 44px; height: 40px; margin-top: .65rem; padding: 0; border: 0; background: transparent; color: var(--quiet); cursor: pointer; }
+.reroll[hidden] { display: none; }
+.reroll:hover { color: #2c2b28; }
+.reroll:disabled { cursor: default; }
+.die { display: block; }
+.home h1 { margin-bottom: 1.1rem; }
+.home > .section-link { margin-top: 2rem; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.image-error { font-size: .85rem; color: var(--quiet); margin: .5rem 0 0; }
+.short-bio { margin: 0; line-height: 1.5; }
+.short-bio span { display: block; }
+.section-link { display: flex; flex-direction: column; align-items: center; gap: .55rem; width: fit-content; margin-inline: auto; text-decoration: none; font-size: .95rem; }
+.down-arrow { display: block; font-size: 1.35rem; line-height: 1; }
+.js .down-arrow { opacity: 0; }
+.js .section-link.is-visible .down-arrow { animation: arrive 1.1s ease .2s both; }
+@keyframes arrive { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
+.section { padding-top: 5rem; }
+.about, .hobbies { min-height: 100svh; display: grid; align-items: center; padding-block: 5rem; }
+.about-content, .hobbies-content { min-width: 0; }
+.about-title { display: flex; align-items: center; gap: 1rem; margin-bottom: 2.5rem; }
+.about-title h2 { margin: 0 .25rem 0 0; }
+.social-link { display: inline-flex; align-items: center; color: var(--quiet); }
+.social-link:hover { color: #2c2b28; }
+.about-content > .section-link { margin-block: 4rem 0; }
+.hobbies-list { padding-left: 1.25rem; margin: 0; line-height: 1.65; }
+.hobbies-list li { padding-left: .2rem; margin-bottom: .8rem; }
+.hobbies-list li:last-child { margin-bottom: 0; }
+.bonsai-display { margin: 4rem 0 0; }
+.bonsai { font-family: 'Courier New', monospace; font-size: .78rem; line-height: 1.15; margin: 0 auto 1rem; max-width: 100%; }
+.bonsai-live { width: 64ch; height: 32.2em; font-size: min(14px, calc((100vw - 48px) / 38.4)); white-space: pre; overflow: hidden; }
+.bonsai-credit { font-size: .8rem; line-height: 1.55; color: var(--quiet); text-align: center; margin: 0; }
+footer { width: max-content; max-width: calc(100% - 48px); padding-block: 2rem 2.25rem; font-size: .8rem; color: var(--quiet); text-align: center; }
+footer p { line-height: 1.55; margin: 0 auto 1.75rem; overflow-wrap: anywhere; }
+.polyring { display: flex; justify-content: center; align-items: center; gap: .65rem; }
+.polyring a { text-decoration: none; }
+.polyring a:hover { text-decoration: underline; }
+.section-nav { display: none; }
+@media (min-width: 1200px) {
+  .section-nav { display: flex; flex-direction: column; gap: .6rem; position: fixed; top: 50%; left: clamp(24px, 4vw, 80px); transform: translateY(-50%); z-index: 2; font-size: .83rem; }
+  .section-nav a { display: grid; grid-template-columns: 28px auto; align-items: center; gap: 13px; min-height: 24px; text-decoration: none; color: #aaa69c; }
+  .nav-line { height: 1px; width: 17px; background: currentColor; }
+  .section-nav a[aria-current] { color: #39372f; }
+  .section-nav a[aria-current] .nav-line { width: 28px; }
+  .section-nav a:hover { color: #39372f; }
+}
+@media (max-width: 600px) {
+  :root { font-size: 18px; }
+  main, footer { width: calc(100% - 44px); }
+  footer { max-width: calc(100% - 44px); }
+  .home { padding-block: 1.35rem; }
+  .image-picker { margin-bottom: 2.4rem; }
+  .opening-image { height: min(420px, 44svh); width: 100%; }
+  .home > .section-link { margin-top: 1.3rem; }
+  h1 { font-size: 1.75rem; }
+  .section { padding-top: 3rem; }
+  .about, .hobbies { padding-block: 3rem; }
+  .bonsai { font-size: clamp(.57rem, 2.4vw, .78rem); }
+  .bonsai-live { font-size: min(14px, calc((100vw - 44px) / 38.4)); }
+  .polyring { gap: .45rem; }
+}
+@media (max-height: 850px) and (min-width: 601px) { .home { padding-block: 1.35rem; } .image-picker { margin-bottom: 2.5rem; } .home > .section-link { margin-top: 1.3rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .js .down-arrow { opacity: 1; } .js .section-link.is-visible .down-arrow { animation: none; } }

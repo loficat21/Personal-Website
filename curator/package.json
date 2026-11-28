@@ -1,0 +1,14 @@
+{
+  "name": "wiki-poetics-curator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "import": "python3 scripts/import_images.py",
+    "next-round": "python3 scripts/next_round.py",
+    "test": "node --test test/server.test.mjs && python3 -m unittest discover -s test -p 'test_*.py'",
+    "test:browser": "node test/browser.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
